@@ -31,3 +31,12 @@ Warhorse was written as a reaction to the approach taken by build tooling and ta
 * Follows industry standards and the best commonly-used patterns wherever possible,
 * Is lightweight, written in ES2015 style and is hopefully, well-tested and documented.
 * It can crush your enemies!
+
+
+## A note on the license
+
+Warhorse currently uses the GPLv3 license.  
+
+This may change in the future to the Apache License, Version 2.0.  
+
+Either way though, Warhorse **can be used freely and without restriction in any commercial or non-commercial** toolchain or project.

@@ -4,11 +4,11 @@
 
 Warhorse is a task runner designed specifically for JavaScript projects.  
 
-And it is deliberately not designed to do everything in the vast multiverse of script space that some crazy b@stard with a keyboard could dream up.  
+And it is deliberately not designed to do everything in the vast multiverse of script space that some crazy b@stard with a keyboard could dream up! 
 
-Instead, it is has been designed to help make developer's lives easier by reducing all typical build and code management tasks to as near zero-configuration as possible.  And by zero-configuration - is meant - zero-effort!
+Instead, it is an on-going attempt to help make developer's lives easier by reducing all typical build and code management tasks to as near zero-configuration as possible. :)
 
-Things it does automatically (if you'll let it):-
+Things it can do for your application or library:-
 
 * Bundle files
 * Compress assets
@@ -17,8 +17,13 @@ Things it does automatically (if you'll let it):-
 * Minimise scripts
 * Package and publish (e.g. NPM)
 
-In addition to this core task runner functionality described... it also offers developers a range of "Conventions" for rapid project development.  In essence a standardised and regularly updated collection of project setups i.e. carefully designed standard project layouts, templates, boilerplate, naming and configuration schemes.  All with the emphasis on practicality, simplicity and readability.
+In addition to task running, Warhorse also offers developers a range of "Conventions" for rapid project development.  These are not an attempt at rocket-science... but simply a set of carefully thought-out standard and standardised:- project layouts, templates, boilerplate, naming and configuration schemes.  
 
+All with the emphasis on practicality, simplicity and readability.
+
+If you find that one of Warhorse's Conventions suits your needs - then you literally have no more work to do - in order to start shipping your app.  
+
+Well, apart from coding your app... ;)
 
 ## Why is Warhorse special?
 

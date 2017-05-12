@@ -15,15 +15,16 @@ And that's just one benefit. :)
 
 ### Project Conventions
 
-#### Templates
+#### Layout
 
 Warhorse offers a number of standard project setups "out-the-box":-
 
-* Client-side application
-* Client-side library
-* Server-side Node.js application
-* NPM module
-* Full-stack application
+* "module" - an NPM module layout
+* "app-web" - Browser application
+* "app-mobile" - Mobile application (Cordova)
+* "client-library" - Client-side library
+* "server" - Server-side Node.js application
+* "full" - Full-stack application
 
 In addition, all client-side applications can be pre-configured for either the browser or Cordova/PhoneGap.
 

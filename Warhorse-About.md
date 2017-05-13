@@ -4,48 +4,59 @@
 
 Warhorse is a task runner designed specifically for JavaScript projects.  
 
-And it is deliberately not designed to do everything in the vast multiverse of script space that some crazy b@stard with a keyboard could dream up! 
+It is an on-going attempt to help make developer's lives easier by reducing all typical build and code management tasks to as near zero-configuration as possible.
 
-Instead, it is an on-going attempt to help make developer's lives easier by reducing all typical build and code management tasks to as near zero-configuration as possible. :)
+It can, and (and if you let it) will, do things automatically like:-
 
-Things it can do for your application or library:-
+* Bundle your files
+* Compress your assets
+* Document your project (API, test, coverage and linting)
+* Minimise your scripts
+* Handle your versioning
+* Package and publish your product (e.g. to NPM)
 
-* Bundle files
-* Compress assets
-* Document projects (API, test, coverage and linting)
-* Handle version control
-* Minimise scripts
-* Package and publish (e.g. NPM)
-
-In addition to task running, Warhorse also offers developers a range of "Conventions" for rapid project development.  These are not an attempt at rocket-science... but simply a set of carefully thought-out standard and standardised:- project layouts, templates, boilerplate, naming and configuration schemes.  
+In addition to running tasks like the above, the Warhorse distribution also offers developers a range of "Conventions" for rapid project development.  A set of carefully thought-out standard and standardised project layouts, templates, boilerplate code, naming and configuration schemes.  
 
 All with the emphasis on practicality, simplicity and readability.
 
-If you find that one of Warhorse's Conventions suits your needs - then you literally have no more work to do - in order to start shipping your app.  
+With the major benefit that - if you find that one of Warhorse's Conventions suits your needs - then you literally have no more work to do - in order to start shipping your app.  
 
-Well, apart from coding your app... ;)
+And thus can focus entirely on developing your app itself. 
 
 ## Why is Warhorse special?
 
 In short, because it's ludicrously simple to use.
 
-How?
+And simple because - instead of offering to let you spend a lot of time installing, scripting and configuring every build, tool and task that exists, or might exist, in the entire vast multiverse - Warhorse won't even let you install a single plug-in!
 
-Instead of offering all the possible build and task options, tools and plug-ins that exist under the sun.  Warhorse decides EVERYTHING it will use itself in advance.   
+Warhorse was written, in part, as a reaction to the approach taken by typical build/dependency management tools and task runners such as Maven, Gradle, Grunt and Gulp.  Warhorse aims to be everything that they are not:-
 
-- and almost as simple to configure.  
-
-And if Warhorse's suggested project Conventions work for you - then your entire project can be automated in less than five minutes and with zero-configuration!
-
-Warhorse was written as a reaction to the approach taken by build tooling and task runners such as Maven, Gradle, Grunt and Gulp.  Warhorse aims to be everything that they are not:-
-
-* An extremely simple to use task-runner,
-* Handles all the typical tasks needed by 90% of JavaScript projects,
-* Works "out-the-box" and has "batteries-included".  No plug-in installations necessary,
-* Is reliable, predictable and simple to modify,
-* Follows industry standards and the best commonly-used patterns wherever possible,
+* Extremely simple to use,
+* Handles the mainstream of JavaScript project needs only - not edge-cases,
+* Works "out-the-box" and has "batteries-included".  No plug-ins or additional dependencies necessary,
+* Is reliable, predictable and simple to customise,
+* Doesn't try to be original, follows industry standards and the best commonly-used patterns wherever possible,
 * Is lightweight, written in ES2015 style and is hopefully, well-tested and documented.
-* It can crush your enemies!
+* Can crush your enemies!
+
+## How does it achieve this?
+
+Warhorse isn't designed to give you more and more choices, more and more options in your build process... it's designed to take them away!
+
+Or to put it less dramatically, Warhorse's pre-configured and extensive toolchain covers more than most JavaScript projects would want to use.  Thus you can approach implementing your project's infrastructural needs in an entirely different way to usual... you can **implement subtractively** ("deleting what you don't want"), **rather than additively** ("configuring what you do want").  
+
+So it's more like sculpting - than scaffolding!
+
+## An even bigger benefit!
+
+And if one of Warhorse's suggested project Conventions seems like a good fit for your project - then after a single:-
+
+```
+warhorse init <your convention>
+```
+
+...your entire project is laid out, configured and automated and ready for you and your team to do serious software development!  How's that for zero-configuration?!? ;)
+
 
 
 ## A note on the license

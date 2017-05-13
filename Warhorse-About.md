@@ -13,7 +13,7 @@ It can, and (and if you let it) will, do things automatically like:-
 * Document your project (API, test, coverage and linting)
 * Minimise your scripts
 * Handle your versioning
-* Package and publish your product (e.g. to NPM)
+* Package and publish your end-product (e.g. to NPM)
 
 In addition to running tasks like the above, the Warhorse distribution also offers developers a range of "Conventions" for rapid project development.  A set of carefully thought-out standard and standardised project layouts, templates, boilerplate code, naming and configuration schemes.  
 
@@ -41,11 +41,13 @@ Warhorse was written, in part, as a reaction to the approach taken by typical bu
 
 ## How does it achieve this?
 
-Warhorse isn't designed to give you more and more choices, more and more options in your build process... it's designed to take them away!
+Warhorse isn't designed to give you more and more choices, more and more options in your build process... it's designed, from the ground-up, to take them away!
 
-Or to put it less dramatically, Warhorse's pre-configured and extensive toolchain covers more than most JavaScript projects would want to use.  Thus you can approach implementing your project's infrastructural needs in an entirely different way to usual... you can **implement subtractively** ("deleting what you don't want"), **rather than additively** ("configuring what you do want").  
+To explain... Warhorse's pre-configured and extensive toolchain covers more than most JavaScript projects would ever want to use.  Thus you can use it to approach implementing your project's infrastructural needs in an entirely different way to other tools.  With Warhorse you **implement subtractively** ("deleting what you don't want"), **rather than additively** ("installing/configuring what you do want").  
 
-So it's more like sculpting - than scaffolding!
+So it's more like sculpting - than scaffolding.
+
+And it's a damn sight faster too!
 
 ## An even bigger benefit!
 

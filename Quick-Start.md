@@ -1,5 +1,3 @@
-# Quick Start
-
 ### Making a New Project
 
 After installation, change directory to where you would like your new JavaScript project set up.  And enter:

@@ -17,11 +17,9 @@ It can, and (and if you let it) will, do things automatically like:-
 
 In addition to running tasks like the above, the Warhorse distribution also offers developers a range of "Conventions" for rapid project development.  A set of carefully thought-out standard and standardised project layouts, templates, boilerplate code, naming and configuration schemes.  
 
-All with the emphasis on practicality, simplicity and readability.
+All with the emphasis on practicality, simplicity and readability. 
 
-With the major benefit that - if you find that one of Warhorse's Conventions suits your needs - then you literally have no more work to do - in order to start shipping your app.  
-
-And thus can focus entirely on developing your app itself. 
+So you can focus entirely on developing your app - rather than infrastructure. 
 
 ## Why is Warhorse special?
 
@@ -29,15 +27,16 @@ In short, because it's ludicrously simple to use.
 
 And simple because - instead of offering to let you spend a lot of time installing, scripting and configuring every build, tool and task that exists, or might exist, in the entire vast multiverse - Warhorse won't even let you install a single plug-in!
 
-Warhorse was written, in part, as a reaction to the approach taken by typical build/dependency management tools and task runners such as Maven, Gradle, Grunt and Gulp.  Warhorse aims to be everything that they are not:-
-
+Warhorse was written, in part, as a reaction to approachs taken by typical build/dependency management tools and task runners such as Maven, Gradle, Grunt and Gulp.  Warhorse tries to be everything that they are not:-
+ 
 * Extremely simple to use,
 * Handles the mainstream of JavaScript project needs only - not edge-cases,
 * Works "out-the-box" and has "batteries-included".  No plug-ins or additional dependencies necessary,
 * Is reliable, predictable and simple to customise,
-* Doesn't try to be original, follows industry standards and the best commonly-used patterns wherever possible,
 * Is lightweight, written in ES2015 style and is hopefully, well-tested and documented.
-* Can crush your enemies!
+* Can crush your enemies!!!... rather than crushing you with configuration, and issues with 3rd party plug-ins and dependencies!
+
+And it tries to do all this, whilst following industry standards and the best commonly-used and KISS patterns wherever possible.
 
 ## How does it achieve this?
 
@@ -57,9 +56,7 @@ And if one of Warhorse's suggested project Conventions seems like a good fit for
 warhorse init <your convention>
 ```
 
-...your entire project is laid out, configured and automated and ready for you and your team to do serious software development!  How's that for zero-configuration?!? ;)
-
-
+...your entire project is laid out in the current directory - already setup and automated and ready for you and your team to do serious software development!  How's that for zero-configuration?!? ;)
 
 ## A note on the license
 

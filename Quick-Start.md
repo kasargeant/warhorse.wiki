@@ -1,94 +1,71 @@
-### Making a New Project
+### Creating a New Module Project
 
 After installation, change directory to where you would like your new JavaScript project set up.  And enter:
 
-    warhorse init your-project
+    warhorse create
 
-Warhorse will setup up a project structure, together will all boilerplate and scripting, in a directory immediately below your current location.
+This will start an interactive session with you, like:-
+```
+kasargeant$ warhorse create
+Warning: This directory is missing a _warhorse.js file and is uninitialised.
 
-    /currentDir/
-    /currentDir/your-project
+WARHORSE active.
+ COMMAND create
+? What name do you want for your project? some-module
+? What is the project's purpose or description? A module designed to do something.
+? What is the name of the project author? Kyle Alexis Sargeant
+? What is the email address for the project? kasargeant@gmail.com
+? What version number should this project be set at? 0.0.0
+? Which license do you wish to use? GPL-3.0
+? Which Warhorse project convention do you wish to use? module
+? Which CSS preprocessor do you wish to use? none
+? Which testing setup do you wish to use? Jest
+? Which template engine do you wish to use? none
 
-[Note: 'init' conforms to NPM naming standards - so, for example, capital letters cannot be used.]
+npm WARN jest-html-reporter@0.1.0 requires a peer of jest@19.x but none was installed.
+npm WARN untitled@0.0.0 No repository field.
+```
 
+Warhorse will have setup up your project structure for a standard NPM module - together will all boilerplate and scripting - in a directory directly below your current location.  If you list the contents of the new directory, you'll see something like:
 
-the two key files used by Warhorse are:-
+```
+_warhorse.js 
+conf         
+dist         
+docs         
+node_modules 
+src          
+test
+package.json 
+```
 
-* ./conf/.warhorserc
-* ./warhorse.js
+Move into the directory to try out it's functionality.  Let's start by doing everything - in one go!
 
-Both can be found in the ./conf/ directory of your new project.
+    cd some-module/
+    warhorse distribute
+
+This will build, lint, test, document and bundle/package a distribution of the module's default placeholder code in dist/.  And if you check, you'll find a close mirror of src/ - but in a NPM ready publishable format.
+ 
+Now try out some more specific commands with Warhorse:-
+
+    warhorse build
+    warhorse lint
+    warhorse test
+
+and of course, there's always:-
+
+    warhorse --help
+
+Finally, if you want to look into to how Warhorse sets up the automation in your project - you'll find everything in the _warhorse.js file that's also been generated.
+
+Happy coding!
 
 ### Use in an Existing Project
 
-To let Warhorse know that you want it to automate your project, two files are required to be added at the top-level of your project directory or in a sub-folder immediately below called conf/ .
+To let Warhorse know that you want it to automate your project, one **_warhorse.js** file is required to be at the top-level of your project directory.  This details how Warhorse should respond when you give it various commands - and also, details the specific tasks (pipelines of actions) that Warhorse will use.
 
-The two key files are:-
+A good example of a very simple task list is: [_warhorse.js](https://github.com/kasargeant/warhorse/blob/master/src/conventions/module/_warhorse.js)
 
-* ./conf/.warhorserc - A configuration file for the Warhorse application.
-* ./warhorse.js - A configuration file for Warhorse's commands and tasks.
+A good example of a full task list is: [_warhorse.js](https://github.com/kasargeant/warhorse/blob/master/_warhorse.js)
 
-And you'll need to edit these to tell Warhorse:-
-
-* Where your source files are found. (Default: ./src/)
-* Where your distribution files are put. (Default: ./dist/)
-* Where your documentation files are put. (Default: ./docs/)
-
-That's all that's required for setup.
-
-### Executing comands
-
-Warhorse is designed to be used on the command-line, or triggered by file watcher or IDE.
-
-    warhorse <command> <options>
-
-It offers a fixed, but configurable, set of available commands to the developer or CI system:-
-
-* **build**: just pack assets and bundle code.
-* **distribute**: runs tests, runs linters, writes docs, packs assets and bundles code.
-* **document**: writes full documentation: API, test, coverage, lint reports.
-* **lint**: runs the various linters across the project source.
-* **lint-fix**: fixes 'auto-fixable' linting issues throughout the project source.,
-* **pack**: packs all assets and moves them into place in the final distribution.
-* **publish**: publishes the distribution, updating versions and tagging.
-* **run**: runs a custom user-defined task script.
-* **test**: runs the unit tests and tests unit coverage.
-* **watch**: actives a project watcher (and optionally, a linked development server). 
-
-Start perhaps by asking Warhorse to build and test absolutely everything!  
-Use:-
-
-    warhorse distribute
-    
-Then, when you're developing, more likely you'll often just want:-
-
-    warhorse build
-
-### Configuring tasks
-
-Warhorse has a single configuration script.  After a standard install, it can be found in the project's root directory:
-
-    ./_warhorse.js
-
-In this file is the skeleton of Warhorse's configuration - for your project - which can be modified to suit your needs - or left, as is, if you require nothing extra.
-
-For example, the 'precompile-sass' action might look like this:
-
-```javascript
-warhorse.task("precompile-sass", function() {
-    warhorse.load({})
-        .compileSASS({})
-        .minifyCSS({})
-        .save("./test/data/client_dist/css/" + warhorse.file.name);
-});
-```
-
-But if you wished to change the defaults - not use minification - and perhaps use instead some custom SASS include path - then you could add a config to the bundle call like:-
-
-```javascript
-warhorse.task("precompile-sass", function() {
-    warhorse.load({})
-        .compileSASS({includePaths: "./some/custom/path/"})
-        .save("./test/data/client_dist/css/" + warhorse.file.name);
-});
-```
+Additionally, you can (SOON!) also use an optional cross-project setting file located in your home directory called: **.warhorse.json**

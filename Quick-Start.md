@@ -1,3 +1,5 @@
+After installation of Warhorse you can setup your new project in a minute or so.
+
 ### Creating a New Module Project
 
 After installation, change directory to where you would like your new JavaScript project set up.  And enter:

@@ -4,6 +4,7 @@
 ### [Installation](https://github.com/kasargeant/warhorse/wiki/Installation)
 ### [Quick Start](https://github.com/kasargeant/warhorse/wiki/Quick-Start)
 
-### [Usage Guide](https://github.com/kasargeant/warhorse/wiki/Warhorse-Usage-Guide)
+### [Commands](https://github.com/kasargeant/warhorse/wiki/Warhorse-Commands)
+### [Configuration](https://github.com/kasargeant/warhorse/wiki/Warhorse-Configuration)
 ### [Warhorse Conventions](https://github.com/kasargeant/warhorse/wiki/Warhorse-Conventions)
 ### [FAQ](https://github.com/kasargeant/warhorse/wiki/Warhorse-FAQ)

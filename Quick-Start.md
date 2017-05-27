@@ -1,10 +1,8 @@
-After installation of Warhorse you can setup your new project in a minute or so.
-
-### Creating a New Module Project
+## Creating a New Module Project
 
 After installation, change directory to where you would like your new JavaScript project set up.  And enter:
 
-    warhorse create
+    warhorse create module
 
 This will start an interactive session with you, like:-
 ```
@@ -19,10 +17,7 @@ WARHORSE active.
 ? What is the email address for the project? kasargeant@gmail.com
 ? What version number should this project be set at? 0.0.0
 ? Which license do you wish to use? GPL-3.0
-? Which Warhorse project convention do you wish to use? module
-? Which CSS preprocessor do you wish to use? none
 ? Which testing setup do you wish to use? Jest
-? Which template engine do you wish to use? none
 
 npm WARN jest-html-reporter@0.1.0 requires a peer of jest@19.x but none was installed.
 npm WARN untitled@0.0.0 No repository field.
@@ -62,7 +57,7 @@ Finally, if you want to look into to how Warhorse sets up the automation in your
 
 Happy coding!
 
-### Use in an Existing Project
+## Use in an Existing Project
 
 To let Warhorse know that you want it to automate your project, one **_warhorse.js** file is required to be at the top-level of your project directory.  This details how Warhorse should respond when you give it various commands - and also, details the specific tasks (pipelines of actions) that Warhorse will use.
 

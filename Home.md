@@ -1,4 +1,4 @@
-## Warhorse Documentation Wiki
+## Warhorse Contents
 
 ### [About](https://github.com/kasargeant/warhorse/wiki/Warhorse-About)
 ### [Installation](https://github.com/kasargeant/warhorse/wiki/Installation)

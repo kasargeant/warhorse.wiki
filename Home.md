@@ -1,5 +1,3 @@
-## Warhorse Contents
-
 ### [About](https://github.com/kasargeant/warhorse/wiki/Warhorse-About)
 ### [Installation](https://github.com/kasargeant/warhorse/wiki/Installation)
 ### [Quick Start](https://github.com/kasargeant/warhorse/wiki/Quick-Start)

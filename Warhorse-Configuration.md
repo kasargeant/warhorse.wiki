@@ -4,28 +4,47 @@ Warhorse has a single configuration script.  After a standard install, it can be
 
 In this file is the skeleton of Warhorse's configuration - which can be modified to suit your needs - or left, as is, if you require nothing special.
 
-For example, the build task looks like this:
+This file has two sections.  One for 'commands' configuration and the other for miscellaneous 'tasks'.
+
+For example, the build command for a typical node module project might look like:-
 
 ```javascript
-warhorse.task("build", function() {
-    warhorse.load("./src/js/**/*.js", function(file) {
-        warhorse.bundle(file, function(file) {
-            warhorse.save(file, "./dist/js/");
-        });    
-    });
-});
+            "build": function() {
+                warhorse.bundle("js", {
+                    src: "src/index.js",
+                    dst: "dist/index.js"
+                });
+                warhorse.minify("js", {
+                    src: "dist/index.js",
+                    dst: "dist/index.min.js"
+                });
+            },
 ```
 
-If you wished to change Warhorse bundling default - and NOT use minification - then you can add a config to the bundle call like:-
+But if you didn't want minification then you could just drop it out like:-
 
 ```javascript
-warhorse.task("build", function() {
-    warhorse.load("./src/js/**/*.js", function(file) {
-        warhorse.bundle(file, function(file) {
-            warhorse.save(file, "./dist/js/");
-        },{
-            minify: false
-        });    
-    });
-});
+            "build": function() {
+                warhorse.bundle("js", {
+                    src: "src/index.js",
+                    dst: "dist/index.js"
+                });
+            },
 ```
+But then, you realise that you want debugging (and or source-maps) - so you could add the 'debug' flag like:-
+
+```javascript
+            "build": function() {
+                warhorse.bundle("js", {
+                    src: "src/index.js",
+                    dst: "dist/index.js",
+                    debug: true
+                });
+            },
+```
+All commands are defined in the same way.  And all tasks have a core set of standard configuration options:-
+
+* conf
+* src
+* dst
+* debug

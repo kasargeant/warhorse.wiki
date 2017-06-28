@@ -17,9 +17,7 @@ WARHORSE active.
 ? What is the email address for the project? kasargeant@gmail.com
 ? What version number should this project be set at? 0.0.0
 ? Which license do you wish to use? GPL-3.0
-? Which testing setup do you wish to use? Jest
 
-npm WARN jest-html-reporter@0.1.0 requires a peer of jest@19.x but none was installed.
 npm WARN untitled@0.0.0 No repository field.
 ```
 
@@ -27,16 +25,19 @@ Warhorse will have setup up your project structure for a standard NPM module - t
 
 ```
 _warhorse.js 
-conf         
-dist         
-docs         
-node_modules 
-src          
-test
+conf/         
+dist/         
+docs/         
+node_modules/ 
+src/          
+test/
+.gitignore
+.npmignore
+LICENSE
 package.json 
 ```
 
-Move into the directory to try out it's functionality.  Let's start by doing everything - in one go!
+Move into the directory to try out it's functionality.  And let's start - by doing everything - in one go!
 
     cd some-module/
     warhorse distribute
@@ -59,10 +60,12 @@ Happy coding!
 
 ## Use in an Existing Project
 
-To let Warhorse know that you want it to automate your project, one **_warhorse.js** file is required to be at the top-level of your project directory.  This details how Warhorse should respond when you give it various commands - and also, details the specific tasks (pipelines of actions) that Warhorse will use.
+To use Warhorse to automate your project, you have two options.
 
-A good example of a very simple task list is: [_warhorse.js](https://github.com/kasargeant/warhorse/blob/master/src/conventions/module/_warhorse.js)
+The first and actually easiest is simply to rearrange your project's directory structure into one that Warhorse recognises and Warhorse will pick it up from there.
+
+The second option is to make a **_warhorse.js** file placed at the top-level ('root') of your project.  This file can tell Warhorse how it should respond when you give it its various commands - like 'build'.  It details the specific tasks (pipelines of actions), locations and other configurations that Warhorse will use.
 
 A good example of a full task list is: [_warhorse.js](https://github.com/kasargeant/warhorse/blob/master/_warhorse.js)
 
-Additionally, you can (SOON!) also use an optional cross-project setting file located in your home directory called: **.warhorse.json**
+And extra detail about what each task's options provide - plus, of course, all the tasks available can be found in Warhorse's API documentation.

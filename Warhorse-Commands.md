@@ -1,6 +1,6 @@
 Warhorse is designed to be used as a command-line tool.
 
-    warhorse <command> <...options>
+    warhorse <command> <optional args>
 
 It offers a fixed, but configurable, set of available commands to the developer:-
 
@@ -8,7 +8,7 @@ It offers a fixed, but configurable, set of available commands to the developer:
 A development build - just precompile templates and bundle code.
 ### create ✅ 
 Creates a new Warhorse project in a sub-directory below the current directory.
-### distribute 🚫 
+### distribute ✅ 
 A full production build - runs tests, runs linters, writes docs, packs assets and bundles code.
 ### document ✅
 Writes full documentation: API, test, coverage, lint reports.
@@ -37,6 +37,6 @@ Or, at the root of an existing project directory - to execute just the tests:-
 
 And as the whole point of automating the routine project work is to... automate it!  The most important command is:-
 
-    warhorse watch
+    warhorse watch 🚫 
 
 Now, feel free to focus on your own code! :)

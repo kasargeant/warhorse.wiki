@@ -19,12 +19,12 @@ And that's just one benefit. :)
 
 Warhorse offers a number of standard project setups "out-the-box":-
 
-* *module* - an server-side (Node) module layout ✅
-* *client* - a browser-based client application layout 🚫
-* *client-mobile* - a mobile-based application (Cordova/PhoneGap) layout 🚫
-* *library* - a client-side library module layout 🚫
-* *server* - a server-side (Node) application layout 🚫
-* *fullstack* - Full-stack application layout 🚫
+* **module** - an server-side (Node) module layout ✅
+* **client** - a browser-based client application layout 🚫
+* **client-mobile** - a mobile-based application (Cordova/PhoneGap) layout 🚫
+* **library** - a client-side library module layout 🚫
+* **server** - a server-side (Node) application layout 🚫
+* **fullstack** - Full-stack application layout 🚫
 
 In addition, all client-side applications can be pre-configured for either the browser or Cordova/PhoneGap.
 

@@ -19,12 +19,12 @@ And that's just one benefit. :)
 
 Warhorse offers a number of standard project setups "out-the-box":-
 
-* "module" - an NPM module layout
-* "app-web" - Browser application
-* "app-mobile" - Mobile application (Cordova)
-* "client-library" - Client-side library
-* "server" - Server-side Node.js application
-* "full" - Full-stack application
+* *module* - an server-side (Node) module layout ✅
+* *client* - a browser-based client application layout 🚫
+* *client-mobile* - a mobile-based application (Cordova/PhoneGap) layout 🚫
+* *library* - a client-side library module layout 🚫
+* *server* - a server-side (Node) application layout 🚫
+* *fullstack* - Full-stack application layout 🚫
 
 In addition, all client-side applications can be pre-configured for either the browser or Cordova/PhoneGap.
 
@@ -32,15 +32,17 @@ In addition, all client-side applications can be pre-configured for either the b
 
 The general project structure of each project template aims to be as flat and as simple as is practical.  Additionally, the various template directory layouts easily interchangeable and overlaid.  For example, starting a project using a client layout and then realising that you wanted a full-stack layout is as easy to fix as one Warhorse command and a file cut 'n paste! 
 
-In each Convention, you will find:-
+In each project Convention, you will find:-
 
-* All configs in one place => conf/
-* All docs in one place => docs/
-* All source in one place => src/
-* All test code, test dependencies in one place => test/
-* All distribution code AND boiler-plate 'encapsulated' in one place => dist/
+* all configuration files in: *./conf*
+* all documentation and reports in: *./docs*
+* all source code in: *./src*
+* all tests can be found in: *./test*
+* all distribution code outputted to: *./dist*
 
 In addition, the 'source', 'test' and 'distribution' directories - are 'mirrors' of each other in structure - thus making all code/asset organisation uniform and "obvious" to anyone looking at this project for the first time.
+
+The only exception to this simple design being package.json, LICENSE and a few others that - require - to be at the top-level.
 
 ## Documentation Conventions
 

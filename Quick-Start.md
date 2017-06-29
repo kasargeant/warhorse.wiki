@@ -68,4 +68,4 @@ The second option is to make a **_warhorse.js** file placed at the top-level ('r
 
 A good example of a full task list is: [_warhorse.js](https://github.com/kasargeant/warhorse/blob/master/_warhorse.js)
 
-And extra detail about what each task's options provide - plus, of course, all the tasks available can be found in Warhorse's API documentation.
+And extra detail about what each task's options provide - plus, of course, all the tasks available can be found in Warhorse's [API Documentation](https://kasargeant.github.io/warhorse/api/index.html).

@@ -46,15 +46,12 @@ This will build, lint, test, document and bundle/package a distribution of the m
  
 Now try out some more specific commands with Warhorse:-
 
-    warhorse build
-    warhorse lint
+    warhorse build js
     warhorse test
 
 and of course, there's always:-
 
     warhorse --help
-
-Finally, if you want to look into to how Warhorse sets up the automation in your project - you'll find everything in the _warhorse.js file that's also been generated.
 
 Happy coding!
 
@@ -64,8 +61,11 @@ To use Warhorse to automate your project, you have two options.
 
 The first and actually easiest is simply to rearrange your project's directory structure into one that Warhorse recognises and Warhorse will pick it up from there.
 
-The second option is to make a **_warhorse.js** file placed at the top-level ('root') of your project.  This file can tell Warhorse how it should respond when you give it its various commands - like 'build'.  It details the specific tasks (pipelines of actions), locations and other configurations that Warhorse will use.
+The second option is to make a **.warhorse** configuration file and place it at the top-level ('root') of your project.  This file can tell Warhorse how it should alter its default actions - when dealing with the source files in that project.  For example, to activate automatic transpilation for all JS related source - *.warhorse's* contents might be:-
 
-A good example of a full task list is: [_warhorse.js](https://github.com/kasargeant/warhorse/blob/master/_warhorse.js)
-
-And extra detail about what each task's options provide - plus, of course, all the tasks available can be found in Warhorse's [API Documentation](https://kasargeant.github.io/warhorse/api/index.html).
+```javascript
+module.exports = {
+    language: "es2015" // Options: "es51", "es2015", "es2016"
+};
+```
+TODO - Add details of all options...
